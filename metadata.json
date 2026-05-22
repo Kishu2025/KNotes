@@ -1,0 +1,6 @@
+{
+  "name": "KNotes",
+  "description": "An offline-first Google Keep-style notes saving app equipped with media attachments, cloud sync indicators, integration portals, and ultra smooth transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
